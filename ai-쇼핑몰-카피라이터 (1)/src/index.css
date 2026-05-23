@@ -1,0 +1,15 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@300;400;500;600;700;850&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Pretendard", "Inter", "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Pretendard", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-primary: #8570E6; /* Cute soft lavender/purple from image */
+  --color-accent: #ECC440;  /* Soft warm yellow from image */
+  --color-dark: #1E1B4B;    /* Deep night purple-slate for solid contrasts */
+  --color-border-gray: #E2E8F0;
+  --color-border-light: #F1F5F9;
+  --color-bg-gray: #FAF9F6;  /* Soft warm ivory background as in references */
+}

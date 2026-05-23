@@ -1,0 +1,6 @@
+{
+  "name": "AI 쇼핑몰 카피라이터",
+  "description": "쿠팡, 스마트스토어, D2C 자사몰 맞춤형 카피 및 상품명 자동 생성 및 글자수 유효성 검증 도구",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
